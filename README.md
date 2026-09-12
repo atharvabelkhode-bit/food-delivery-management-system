@@ -17,4 +17,3 @@ streamlit run app.py
 - **Restaurant Partner:** sign in with `PARTNER2026` to add, edit, pause, or remove menu items, attach image URLs, and update incoming order statuses.
 - **Administrator:** sign in with `ADMIN2026` to view platform metrics, update delivery states, and export customer data as CSV or Excel.
 
-All data is automatically seeded in `data/` on the first run. Delete the JSON files in that folder to reset the local demo data.
